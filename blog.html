@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agricultural Blog - Kasgreen Farms Ltd | Farming Tips & News</title>
+    <meta name="description" content="Get the latest farming tips, agricultural insights, and company updates from Kasgreen Farms. Learn about rice cultivation, chicken farming, and sustainable agriculture in Zambia.">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Nunito:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="assets/img/logo.jpg" alt="Kasgreen Farms Ltd" style="height: 50px; width: auto;">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="shop.html" class="nav-link">Shop</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="recipes.html" class="nav-link">Recipes</a>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link active">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Blog Header -->
+    <section class="blog-header">
+        <div class="container">
+            <h1>Agricultural Insights & Updates</h1>
+            <p class="blog-subtitle">Expert farming tips, industry news, and updates from Kasgreen Farms</p>
+        </div>
+    </section>
+
+    <!-- Featured Post -->
+    <section class="featured-post-section">
+        <div class="container">
+            <div class="featured-post">
+                <div class="featured-image">
+                    <img src="assets/img/RICE (5).jpg" alt="Rice Farming Techniques">
+                    <div class="featured-badge">Featured</div>
+                </div>
+                <div class="featured-content">
+                    <div class="post-meta">
+                        <span class="category">Rice Farming</span>
+                        <span class="date">November 5, 2025</span>
+                        <span class="read-time">5 min read</span>
+                    </div>
+                    <h2>Maximizing Rice Yield: Advanced Techniques for Zambian Farmers</h2>
+                    <p>Discover the latest agricultural methods that have helped Kasgreen Farms achieve exceptional rice yields in Northern Zambia. From soil preparation to harvest timing, learn the secrets of successful rice cultivation.</p>
+                    <a href="#" class="read-more-btn">
+                        <i class="fas fa-arrow-right"></i>
+                        Read Full Article
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Categories -->
+    <section class="blog-categories">
+        <div class="container">
+            <h3>Browse by Category</h3>
+            <div class="category-filters">
+                <button class="category-btn active" data-category="all">All Posts</button>
+                <button class="category-btn" data-category="rice-farming">Rice Farming</button>
+                <button class="category-btn" data-category="chicken-farming">Chicken Farming</button>
+                <button class="category-btn" data-category="sustainability">Sustainability</button>
+                <button class="category-btn" data-category="company-news">Company News</button>
+                <button class="category-btn" data-category="farming-tips">Farming Tips</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts Grid -->
+    <section class="blog-posts-section">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- Post 1 -->
+                <article class="blog-post" data-category="rice-farming">
+                    <div class="post-image">
+                        <img src="assets/img/RICE (3).jpg" alt="Sustainable Rice Farming">
+                        <div class="post-category">Rice Farming</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="date">November 1, 2025</span>
+                            <span class="read-time">4 min read</span>
+                        </div>
+                        <h3>Sustainable Rice Farming Practices in Zambia</h3>
+                        <p>Learn how sustainable farming methods can improve rice quality while protecting the environment. Our eco-friendly approach to rice cultivation.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="blog-post" data-category="chicken-farming">
+                    <div class="post-image">
+                        <img src="assets/img/CHICKENS (2).jpg" alt="Chicken Nutrition">
+                        <div class="post-category">Chicken Farming</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="date">October 28, 2025</span>
+                            <span class="read-time">6 min read</span>
+                        </div>
+                        <h3>Optimal Nutrition for Healthy Broiler Chickens</h3>
+                        <p>Discover the feeding strategies that ensure our chickens grow healthy and strong. Quality nutrition leads to premium meat products.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="blog-post" data-category="farming-tips">
+                    <div class="post-image">
+                        <img src="assets/img/RICE (7).jpg" alt="Seasonal Farming">
+                        <div class="post-category">Farming Tips</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="date">October 25, 2025</span>
+                            <span class="read-time">3 min read</span>
+                        </div>
+                        <h3>Seasonal Farming Calendar for Zambian Agriculture</h3>
+                        <p>Plan your farming activities with our comprehensive seasonal guide. Know when to plant, cultivate, and harvest for maximum yield.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 4 -->
+                <article class="blog-post" data-category="company-news">
+                    <div class="post-image">
+                        <img src="assets/img/CHICKENS (4).jpg" alt="Farm Expansion">
+                        <div class="post-category">Company News</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="date">October 20, 2025</span>
+                            <span class="read-time">2 min read</span>
+                        </div>
+                        <h3>Kasgreen Farms Expands Chicken Production Facility</h3>
+                        <p>We're excited to announce the expansion of our chicken farming operations to meet growing demand for quality poultry products.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 5 -->
+                <article class="blog-post" data-category="sustainability">
+                    <div class="post-image">
+                        <img src="assets/img/RICE (9).jpg" alt="Water Conservation">
+                        <div class="post-category">Sustainability</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="date">October 15, 2025</span>
+                            <span class="read-time">5 min read</span>
+                        </div>
+                        <h3>Water Conservation Techniques in Rice Farming</h3>
+                        <p>Explore innovative irrigation methods that reduce water usage while maintaining high rice quality. Sustainable farming for the future.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 6 -->
+                <article class="blog-post" data-category="farming-tips">
+                    <div class="post-image">
+                        <img src="assets/img/CHICKENS (5).jpg" alt="Disease Prevention">
+                        <div class="post-category">Farming Tips</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="date">October 10, 2025</span>
+                            <span class="read-time">4 min read</span>
+                        </div>
+                        <h3>Disease Prevention in Poultry Farming</h3>
+                        <p>Learn essential biosecurity measures and health management practices to keep your chicken flock healthy and productive.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-section">
+                <button class="load-more-btn">
+                    <i class="fas fa-plus"></i>
+                    Load More Articles
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-signup">
+                <div class="newsletter-content">
+                    <div class="newsletter-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Stay Updated with Agricultural Insights</h3>
+                    <p>Subscribe to our newsletter and get the latest farming tips, industry news, and exclusive updates delivered to your inbox.</p>
+                    <form id="newsletter-form" class="newsletter-form">
+                        <div class="form-row">
+                            <input type="email" id="newsletter-email" placeholder="Enter your email address" required>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                                Subscribe
+                            </button>
+                        </div>
+                        <p class="newsletter-note">
+                            <i class="fas fa-shield-alt"></i>
+                            We respect your privacy. Unsubscribe at any time.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kasgreen Farms Ltd</h3>
+                    <p>Your trusted source for premium Zambian agricultural products and farming expertise.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/KasgreenFarmsLTD" target="_blank">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://wa.me/260977331916" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="tel:+260977331916">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                        <a href="mailto:kasgreenfarms@gmail.com">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Plot No. 6327, off Ngwerere Road, Ngwerere, Chibombo</p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+260977331916">+260 977 331 916</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:kasgreenfarms@gmail.com">kasgreenfarms@gmail.com</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kasgreen Farms Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js"></script>
+    
+    <style>
+        /* Navigation - Exact match from index.html */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .nav-logo h2 {
+            color: #28a745;
+            font-weight: 700;
+        }
+
+        .nav-logo a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #28a745;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .bar {
+            width: 25px;
+            height: 3px;
+            background: #333;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+        }
+
+        /* Blog Page Styles */
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Blog Header */
+        .blog-header {
+            background: linear-gradient(135deg, #00843D 0%, #145A32 100%);
+            color: white;
+            padding: 120px 0 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .blog-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('assets/img/RICE (2).jpg') center/cover;
+            opacity: 0.1;
+            z-index: 1;
+        }
+
+        .blog-header .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .blog-header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .blog-subtitle {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        /* Featured Post */
+        .featured-post-section {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .featured-post {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .featured-image {
+            position: relative;
+            height: 400px;
+            overflow: hidden;
+        }
+
+        .featured-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .featured-post:hover .featured-image img {
+            transform: scale(1.05);
+        }
+
+        .featured-badge {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .featured-content {
+            padding: 40px;
+        }
+
+        .post-meta {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+        }
+
+        .category {
+            background: #28a745;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-weight: 500;
+        }
+
+        .date, .read-time {
+            color: #6c757d;
+        }
+
+        .featured-content h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+
+        .featured-content p {
+            color: #6c757d;
+            margin-bottom: 25px;
+            line-height: 1.7;
+        }
+
+        .read-more-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, #28a745, #20c997);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .read-more-btn:hover {
+            background: linear-gradient(135deg, #218838, #1e7e34);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(40, 167, 69, 0.3);
+        }
+
+        /* Blog Categories */
+        .blog-categories {
+            padding: 60px 0;
+            background: white;
+        }
+
+        .blog-categories h3 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #2c3e50;
+            font-size: 1.8rem;
+        }
+
+        .category-filters {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .category-btn {
+            padding: 10px 20px;
+            border: 2px solid #e9ecef;
+            background: white;
+            color: #6c757d;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .category-btn:hover,
+        .category-btn.active {
+            background: #00843D;
+            border-color: #00843D;
+        }
+
+        /* Blog Posts Grid */
+        .blog-posts-section {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .blog-post {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+        }
+
+        .blog-post:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .post-image {
+            position: relative;
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .post-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .blog-post:hover .post-image img {
+            transform: scale(1.05);
+        }
+
+        .post-category {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(0, 132, 61, 0.9);
+            color: white;
+            padding: 6px 12px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .post-content {
+            padding: 25px;
+        }
+
+        .post-content .post-meta {
+            margin-bottom: 15px;
+        }
+
+        .post-content h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: #2c3e50;
+            line-height: 1.4;
+        }
+
+        .post-content p {
+            color: #6c757d;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .read-more {
+            color: #00843D;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .read-more:hover {
+            color: #145A32;
+            gap: 10px;
+        }
+
+        /* Load More Button */
+        .load-more-section {
+            text-align: center;
+        }
+
+        .load-more-btn {
+            background: linear-gradient(135deg, #6c757d, #495057);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .load-more-btn:hover {
+            background: linear-gradient(135deg, #495057, #343a40);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(108, 117, 125, 0.3);
+        }
+
+        /* Newsletter Section */
+        .newsletter-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #145A32, #00843D);
+        }
+
+        .newsletter-signup {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 50px 40px;
+            text-align: center;
+            color: white;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .newsletter-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2rem;
+        }
+
+        .newsletter-signup h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .newsletter-signup p {
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .newsletter-form .form-row {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .newsletter-form input {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1rem;
+            min-width: 300px;
+            flex: 1;
+            max-width: 400px;
+        }
+
+        .newsletter-form button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background: linear-gradient(135deg, #FFD33D, #E35205);
+            color: #145A32;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .newsletter-form button:hover {
+            background: linear-gradient(135deg, #E35205, #FFD33D);
+            transform: translateY(-2px);
+        }
+
+        .newsletter-note {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .blog-header h1 {
+                font-size: 2rem;
+            }
+
+            .featured-post {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-image {
+                height: 250px;
+            }
+
+            .featured-content {
+                padding: 25px;
+            }
+
+            .featured-content h2 {
+                font-size: 1.5rem;
+            }
+
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .category-filters {
+                justify-content: flex-start;
+                overflow-x: auto;
+                padding-bottom: 10px;
+            }
+
+            .newsletter-form .form-row {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .newsletter-form input {
+                min-width: auto;
+                width: 100%;
+                max-width: none;
+            }
+        }
+
+        /* Animation Classes */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+    
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Category filtering
+        const categoryBtns = document.querySelectorAll('.category-btn');
+        const blogPosts = document.querySelectorAll('.blog-post');
+
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                categoryBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+                
+                const category = btn.getAttribute('data-category');
+                
+                // Filter posts
+                blogPosts.forEach(post => {
+                    if (category === 'all' || post.getAttribute('data-category') === category) {
+                        post.style.display = 'block';
+                        setTimeout(() => {
+                            post.style.opacity = '1';
+                            post.style.transform = 'translateY(0)';
+                        }, 100);
+                    } else {
+                        post.style.opacity = '0';
+                        post.style.transform = 'translateY(20px)';
+                        setTimeout(() => {
+                            post.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // Newsletter form submission
+        document.getElementById('newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('newsletter-email').value;
+            
+            if (email) {
+                // Create WhatsApp message
+                const message = `Hello! I'd like to subscribe to the Kasgreen Farms newsletter.
+
+📧 *Email:* ${email}
+
+Please add me to your mailing list for agricultural insights, farming tips, and company updates.
+
+Thank you!`;
+                
+                const whatsappUrl = `https://wa.me/260977331916?text=${encodeURIComponent(message)}`;
+                
+                // Show success message
+                alert('Thank you for subscribing! You will be redirected to WhatsApp to confirm your subscription.');
+                
+                // Open WhatsApp
+                window.open(whatsappUrl, '_blank');
+                
+                // Reset form
+                this.reset();
+            }
+        });
+
+        // Load more functionality
+        document.querySelector('.load-more-btn').addEventListener('click', function() {
+            // Simulate loading more posts
+            alert('More articles coming soon! Stay tuned for the latest agricultural insights from Kasgreen Farms.');
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Add fade-in animation to elements
+        document.addEventListener('DOMContentLoaded', function() {
+            const animatedElements = document.querySelectorAll('.blog-post, .featured-post, .newsletter-signup');
+            
+            animatedElements.forEach(el => {
+                el.classList.add('fade-in');
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>

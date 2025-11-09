@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasgreen Farms Ltd | Premium Nakonde Rice & Fresh Farm Chicken</title>
+    <meta name="description" content="Welcome to Kasgreen Farms - Your trusted source for premium Nakonde Rice and fresh farm chicken in Zambia. Quality products from our farm to your table.">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Nunito:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(20, 90, 50, 0.95); /* darker green */
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .nav-logo h2 {
+            color: #FFD33D; /* golden yellow */
+            font-weight: 700;
+        }
+
+        .nav-logo a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: #fff;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #FFD33D;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .bar {
+            width: 25px;
+            height: 3px;
+            background: #FFD33D;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        /* Hero Slider */
+        .hero-slider {
+            position: relative;
+            height: 100vh;
+            overflow: hidden;
+        }
+        
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .slide.active {
+            opacity: 1;
+        }
+        
+        .slide-content {
+            text-align: center;
+            color: white;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 3rem;
+            border-radius: 15px;
+            max-width: 800px;
+        }
+        
+        .slide-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        }
+        
+        .slide-content p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+        }
+        
+        .slider-nav {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 15px;
+        }
+        
+        .nav-dot {
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .nav-dot.active {
+            background: #FFD33D;
+        }
+        
+        .slider-arrows {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 132, 61, 0.3); /* primary green with transparency */
+            border: none;
+            color: white;
+            font-size: 2rem;
+            padding: 15px 20px;
+            cursor: pointer;
+            transition: background 0.3s;
+            border-radius: 50%;
+        }
+        
+        .slider-arrows:hover {
+            background: rgba(0, 132, 61, 0.6);
+        }
+        
+        .prev {
+            left: 30px;
+        }
+        
+        .next {
+            right: 30px;
+        }
+
+        /* Product Showcase */
+        .product-showcase {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #fff 0%, #f5f7fa 100%);
+        }
+
+        .showcase-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .showcase-header h2 {
+            font-size: 2.5rem;
+            color: #00843D; /* primary green */
+            margin-bottom: 1rem;
+        }
+
+        .showcase-header p {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .product-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            border-bottom: 3px solid #E35205; /* deep orange accent */
+        }
+        
+        .product-card .badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #00843D;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            z-index: 2;
+        }
+        
+        .product-image {
+            height: 250px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .product-info {
+            padding: 25px;
+        }
+        
+        .product-info h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+        
+        .product-info p {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .product-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .feature-tag {
+            background: #e8f5e8;
+            color: #00843D;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #00843D 0%, #145A32 100%);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-section p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        
+        .btn {
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        .btn-primary {
+            background: #00843D;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: #145A32;
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid #FFD33D;
+        }
+        
+        .btn-secondary:hover {
+            background: #FFD33D;
+            color: #145A32;
+        }
+
+        /* Footer */
+        .footer {
+            background: #145A32;
+            color: white;
+            padding: 40px 0 20px;
+            text-align: center;
+        }
+
+        .footer h3 {
+            margin-bottom: 1rem;
+            color: #FFD33D;
+        }
+
+        .footer p {
+            opacity: 0.8;
+            margin-bottom: 1rem;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .social-links a {
+            color: white;
+            font-size: 1.5rem;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: #FFD33D;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 20px;
+            padding-top: 20px;
+            opacity: 0.6;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .slide-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .slide-content p {
+                font-size: 1.1rem;
+            }
+            
+            .product-cards {
+                grid-template-columns: 1fr;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .showcase-header h2 {
+                font-size: 2rem;
+            }
+
+            .cta-section h2 {
+                font-size: 2rem;
+            }
+            
+            .recipe-signup-banner {
+                padding: 30px 20px;
+            }
+            
+            .signup-form .form-row {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .signup-form input {
+                min-width: auto;
+            }
+        }
+
+        /* Recipe Collection Signup Styles */
+        .recipe-collection-section {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .recipe-signup-banner {
+            position: relative;
+            border-radius: 20px;
+            padding: 50px 40px;
+            margin: 0 auto;
+            text-align: center;
+            color: white;
+            overflow: hidden;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.2);
+            max-width: 800px;
+        }
+        
+        .signup-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+        
+        .signup-bg-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.4) blur(1px);
+        }
+        
+        .signup-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(0, 132, 61, 0.8), rgba(20, 90, 50, 0.9));
+            z-index: 2;
+        }
+        
+        .signup-content {
+            position: relative;
+            z-index: 3;
+        }
+        
+        .signup-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .signup-icon i {
+            font-size: 2rem;
+            color: white;
+        }
+        
+        .recipe-signup-banner h3 {
+            color: white;
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+        
+        .recipe-signup-banner p {
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+        
+        .signup-form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .signup-form .form-row {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+        
+        .signup-form input {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1rem;
+            min-width: 200px;
+            flex: 1;
+            max-width: 250px;
+        }
+        
+        .signup-form button {
+            padding: 15px 35px;
+            border: none;
+            border-radius: 25px;
+            background: linear-gradient(135deg, #00843D, #145A32);
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1rem;
+            box-shadow: 0 5px 20px rgba(0, 132, 61, 0.3);
+        }
+        
+        .signup-form button:hover {
+            background: linear-gradient(135deg, #145A32, #00843D);
+            box-shadow: 0 8px 30px rgba(0, 132, 61, 0.4);
+        }
+        
+        .signup-note {
+            margin-top: 20px;
+            font-size: 0.95rem;
+            opacity: 0.9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 12px 20px;
+            border-radius: 25px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .signup-note i {
+            color: #FFD33D;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="assets/img/logo.jpg" alt="Kasgreen Farms Ltd" style="height: 50px; width: auto;">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="shop.html" class="nav-link">Shop</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="recipes.html" class="nav-link">Recipes</a>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider">
+        <!-- Slide 1 -->
+        <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('assets/img/IMG-20251014-WA0013.jpg');">
+            <div class="slide-content">
+                <h1>Welcome to Kasgreen Farms</h1>
+                <p>Premium Nakonde Rice & Fresh Farm Chicken from the heart of Zambia</p>
+                <div class="cta-buttons">
+                    <a href="shop.html" class="btn btn-primary">
+                        <i class="fas fa-shopping-cart"></i> Shop Now
+                    </a>
+                    <a href="about.html" class="btn btn-secondary">
+                        <i class="fas fa-leaf"></i> Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('assets/img/logo.jpg');">
+            <div class="slide-content">
+                <h1>Premium Nakonde Rice</h1>
+                <p>100% Zambian grown rice in multiple pack sizes - 1kg, 2kg, 5kg & 10kg</p>
+                <div class="cta-buttons">
+                    <a href="shop.html" class="btn btn-primary">
+                        <i class="fas fa-seedling"></i> Order Rice
+                    </a>
+                    <a href="recipes.html" class="btn btn-secondary">
+                        <i class="fas fa-utensils"></i> Get Recipes
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('assets/img/CHICKENS (2).jpg');">
+            <div class="slide-content">
+                <h1>Fresh Farm Chicken</h1>
+                <p>Farm-raised with care, available whole or cut to your preference</p>
+                <div class="cta-buttons">
+                    <a href="shop.html" class="btn btn-primary">
+                        <i class="fas fa-drumstick-bite"></i> Order Chicken
+                    </a>
+                    <a href="contact.html" class="btn btn-secondary">
+                        <i class="fas fa-phone"></i> Contact Us
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <button class="slider-arrows prev" onclick="changeSlide(-1)">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="slider-arrows next" onclick="changeSlide(1)">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+        <div class="slider-nav">
+            <div class="nav-dot active" onclick="currentSlide(1)"></div>
+            <div class="nav-dot" onclick="currentSlide(2)"></div>
+            <div class="nav-dot" onclick="currentSlide(3)"></div>
+        </div>
+    </section>
+
+    <!-- Product Showcase -->
+    <section class="product-showcase">
+        <div class="container">
+            <div class="showcase-header">
+                <h2>Our Premium Products</h2>
+                <p>Discover our range of high-quality Nakonde rice and fresh farm chicken, carefully selected and prepared for Zambian families</p>
+            </div>
+
+            <div class="product-cards">
+                <!-- Rice Card 1kg -->
+                <div class="product-card">
+                    <div class="badge">Most Popular</div>
+                    <div class="product-image" style="background-image: url('assets/img/IMG-20251014-WA0017.jpg');"></div>
+                    <div class="product-info">
+                        <h3>Nakonde Rice - 1kg</h3>
+                        <p>Perfect for small families. Premium quality rice from the fertile soils of Nakonde District.</p>
+                        <div class="product-features">
+                            <span class="feature-tag">100% Zambian</span>
+                            <span class="feature-tag">Premium Quality</span>
+                            <span class="feature-tag">K50</span>
+                        </div>
+                        <a href="https://wa.me/260977331916?text=Hello! I'd like to order Nakonde Rice 1kg pack for K50." class="btn btn-primary" target="_blank">
+                            <i class="fab fa-whatsapp"></i> WhatsApp Order
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Rice Card 2kg -->
+                <div class="product-card">
+                    <div class="badge">Great Value</div>
+                    <div class="product-image" style="background-image: url('assets/img/RICE (6).jpg');"></div>
+                    <div class="product-info">
+                        <h3>Nakonde Rice - 2kg</h3>
+                        <p>Ideal for medium families. Great value pack with the same premium quality you trust.</p>
+                        <div class="product-features">
+                            <span class="feature-tag">100% Zambian</span>
+                            <span class="feature-tag">Family Size</span>
+                            <span class="feature-tag">K80</span>
+                        </div>
+                        <a href="https://wa.me/260977331916?text=Hello! I'd like to order Nakonde Rice 2kg pack for K80." class="btn btn-primary" target="_blank">
+                            <i class="fab fa-whatsapp"></i> WhatsApp Order
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Rice Card 5kg -->
+                <div class="product-card">
+                    <div class="badge">Best Value</div>
+                    <div class="product-image" style="background-image: url('assets/img/RICE (3).jpg');"></div>
+                    <div class="product-info">
+                        <h3>Nakonde Rice - 5kg</h3>
+                        <p>Perfect for large families. Our most popular size offering the best value for money.</p>
+                        <div class="product-features">
+                            <span class="feature-tag">100% Zambian</span>
+                            <span class="feature-tag">Best Value</span>
+                            <span class="feature-tag">K190</span>
+                        </div>
+                        <a href="https://wa.me/260977331916?text=Hello! I'd like to order Nakonde Rice 5kg pack for K190." class="btn btn-primary" target="_blank">
+                            <i class="fab fa-whatsapp"></i> WhatsApp Order
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Rice Card Custom Order -->
+                <div class="product-card">
+                    <div class="badge">Custom Order</div>
+                    <div class="product-image custom-rice-slideshow" id="custom-rice-slideshow" style="background-image: url('assets/img/RICE (1).jpg');"></div>
+                    <div class="product-info">
+                        <h3>Nakonde Rice - Custom Order</h3>
+                        <p>Custom orders available! Specify how many kilos you need. Perfect for large families, events, or businesses.</p>
+                        <div class="product-features">
+                            <span class="feature-tag">100% Zambian</span>
+                            <span class="feature-tag">Custom Order</span>
+                            <span class="feature-tag">K28/kg</span>
+                        </div>
+                        <a href="shop.html" class="btn btn-primary">
+                            <i class="fas fa-shopping-cart"></i> Order Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Chicken Card -->
+                <div class="product-card">
+                    <div class="badge">Farm Fresh</div>
+                    <div class="product-image" style="background-image: url('assets/img/CHICKENS (1).jpg');"></div>
+                    <div class="product-info">
+                        <h3>Fresh Farm Chicken</h3>
+                        <p>Farm-raised chicken with care and quality feed. Available whole or cut to your preference.</p>
+                        <div class="product-features">
+                            <span class="feature-tag">Farm Raised</span>
+                            <span class="feature-tag">Fresh Daily</span>
+                            <span class="feature-tag">K150</span>
+                        </div>
+                        <a href="https://wa.me/260977331916?text=Hello! I'd like to order Fresh Farm Chicken for K150." class="btn btn-primary" target="_blank">
+                            <i class="fab fa-whatsapp"></i> WhatsApp Order
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Custom Chicken Order Card -->
+                <div class="product-card">
+                    <div class="badge">Custom Order</div>
+                    <div class="product-image custom-chicken-slideshow" id="custom-chicken-slideshow" style="background-image: url('assets/img/CHICKENS (1).jpg');"></div>
+                    <div class="product-info">
+                        <h3>Fresh Chicken - Custom Order</h3>
+                        <p>Custom chicken orders available! Perfect for events, parties, or bulk purchases. Specify your quantity needs.</p>
+                        <div class="product-features">
+                            <span class="feature-tag">Farm Fresh</span>
+                            <span class="feature-tag">Custom Quantity</span>
+                            <span class="feature-tag">K150/chicken</span>
+                        </div>
+                        <a href="shop.html" class="btn btn-primary">
+                            <i class="fas fa-shopping-cart"></i> Order Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recipe Card -->
+                <div class="product-card">
+                    <div class="badge">Free</div>
+                    <div class="product-image" style="background-image: url('kasgreen-fried-rice-dish.jpg');"></div>
+                    <div class="product-info">
+                        <h3>Free Recipe Collection</h3>
+                        <p>Get our complete collection of traditional Zambian recipes using our premium products.</p>
+                        <div class="product-features">
+                            <span class="feature-tag">Traditional</span>
+                            <span class="feature-tag">Easy to Follow</span>
+                            <span class="feature-tag">Free</span>
+                        </div>
+                        <a href="recipes.html" class="btn btn-primary">
+                            <i class="fas fa-download"></i> Get Recipes
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipe Collection Signup -->
+    <section class="recipe-collection-section">
+        <div class="container">
+            <div class="recipe-signup-banner">
+                <div class="signup-background">
+                    <img src="assets/img/RICE (8).jpg" alt="Traditional Zambian Cooking" class="signup-bg-image">
+                    <div class="signup-overlay"></div>
+                </div>
+                <div class="signup-content">
+                    <div class="signup-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Get Your Complete Recipe Collection</h3>
+                    <p>Sign up to receive our full collection of traditional Zambian recipes using our premium Nakonde rice and fresh farm chicken!</p>
+                    <form id="recipe-signup-form" class="signup-form">
+                        <div class="form-row">
+                            <input type="text" id="signup-name" placeholder="Your Name" required>
+                            <input type="email" id="signup-email" placeholder="Your Email Address" required>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-download"></i>
+                                Get Free Recipe Pack
+                            </button>
+                        </div>
+                        <p class="signup-note">
+                            <i class="fas fa-users"></i>
+                            Join over 500+ Zambian families enjoying our recipes!
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Experience Premium Quality?</h2>
+            <p>Join thousands of Zambian families who trust Kasgreen Farms for their daily meals</p>
+            <div class="cta-buttons">
+                <a href="shop.html" class="btn btn-primary">
+                    <i class="fas fa-shopping-cart"></i> Start Shopping
+                </a>
+                <a href="contact.html" class="btn btn-secondary">
+                    <i class="fas fa-phone"></i> Contact Us
+                </a>
+                <a href="https://wa.me/260977331916" class="btn btn-secondary" target="_blank">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <h3>Kasgreen Farms Ltd</h3>
+            <p>Your trusted source for premium Zambian agricultural products</p>
+            <div class="social-links">
+                <a href="https://facebook.com/KasgreenFarmsLTD" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://wa.me/260977331916" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="tel:+260977331916">
+                    <i class="fas fa-phone"></i>
+                </a>
+                <a href="mailto:kasgreenfarms@gmail.com">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kasgreen Farms Ltd. All rights reserved. | "Feeding Zambia, One Grain at a Time."</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Slider functionality
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.nav-dot');
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === index);
+            });
+            dots.forEach((dot, i) => {
+                dot.classList.toggle('active', i === index);
+            });
+        }
+
+        function changeSlide(direction) {
+            currentSlideIndex += direction;
+            if (currentSlideIndex >= slides.length) currentSlideIndex = 0;
+            if (currentSlideIndex < 0) currentSlideIndex = slides.length - 1;
+            showSlide(currentSlideIndex);
+        }
+
+        function currentSlide(index) {
+            currentSlideIndex = index - 1;
+            showSlide(currentSlideIndex);
+        }
+
+        // Auto-slide every 60 seconds
+        setInterval(() => {
+            changeSlide(1);
+        }, 60000);
+
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Custom Rice Slideshow
+        const riceImages = [
+            'assets/img/RICE (1).jpg',
+            'assets/img/RICE (2).jpg',
+            'assets/img/RICE (3).jpg',
+            'assets/img/RICE (4).jpg',
+            'assets/img/RICE (5).jpg',
+            'assets/img/RICE (6).jpg',
+            'assets/img/RICE (7).jpg',
+            'assets/img/RICE (8).jpg',
+            'assets/img/RICE (9).jpg',
+            'assets/img/RICE (10).jpg'
+        ];
+        
+        let currentRiceImageIndex = 0;
+        const customRiceSlideshow = document.getElementById('custom-rice-slideshow');
+        
+        function changeRiceImage() {
+            if (customRiceSlideshow) {
+                currentRiceImageIndex = (currentRiceImageIndex + 1) % riceImages.length;
+                customRiceSlideshow.style.backgroundImage = `url('${riceImages[currentRiceImageIndex]}')`;
+            }
+        }
+        
+        // Start the slideshow - change image every 60 seconds
+        setInterval(changeRiceImage, 60000);
+
+        // Custom Chicken Slideshow for Homepage
+        const chickenImages = [
+            'assets/img/CHICKENS (1).jpg',
+            'assets/img/CHICKENS (2).jpg',
+            'assets/img/CHICKENS (3).jpg',
+            'assets/img/CHICKENS (4).jpg',
+            'assets/img/CHICKENS (5).jpg',
+            'assets/img/CHICKEN.jpg'
+        ];
+        
+        let currentChickenImageIndex = 0;
+        const customChickenSlideshow = document.getElementById('custom-chicken-slideshow');
+        
+        function changeChickenImage() {
+            if (customChickenSlideshow) {
+                currentChickenImageIndex = (currentChickenImageIndex + 1) % chickenImages.length;
+                customChickenSlideshow.style.backgroundImage = `url('${chickenImages[currentChickenImageIndex]}')`;
+            }
+        }
+        
+        // Start the chicken slideshow - change image every 60 seconds
+        setInterval(changeChickenImage, 60000);
+
+        // Recipe signup form functionality
+        document.getElementById('recipe-signup-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('signup-name').value;
+            const email = document.getElementById('signup-email').value;
+            
+            if (name && email) {
+                // Create WhatsApp message
+                const message = `Hello! I'd like to receive the complete recipe collection from Kasgreen Farms.
+
+📝 *My Details:*
+Name: ${name}
+Email: ${email}
+
+I'm interested in getting your traditional Zambian recipes using your premium Nakonde rice and fresh farm chicken. Please send me the free recipe collection!
+
+Thank you! 🍚🐔`;
+                
+                const whatsappUrl = `https://wa.me/260977331916?text=${encodeURIComponent(message)}`;
+                
+                // Show success message
+                alert('Thank you for your interest! You will be redirected to WhatsApp to complete your recipe collection request.');
+                
+                // Open WhatsApp
+                window.open(whatsappUrl, '_https://wa.me/260977331916?text=Hello! I');
+                
+                // Reset form
+                this.reset();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Recipes - Kasgreen Farms Ltd | Traditional Zambian Recipes</title>
+    <meta name="description" content="Get free traditional Zambian recipes using Kasgreen Farms premium rice and chicken. Download recipe collection and cooking tips.">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Nunito:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="assets/img/logo.jpg" alt="Kasgreen Farms Ltd" style="height: 50px; width: auto;">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="shop.html" class="nav-link">Shop</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="recipes.html" class="nav-link active">Recipes</a>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Recipe Header -->
+    <section class="recipe-header">
+        <div class="container">
+            <h1>Free Chicken & Rice Recipes</h1>
+            <p class="recipe-subtitle">Traditional Zambian recipes using our premium Nakonde rice and fresh farm chicken</p>
+            
+            <!-- Recipe Email Signup -->
+            <div class="recipe-signup-banner">
+                <div class="signup-background">
+                    <img src="assets/img/RICE (8).jpg" alt="Traditional Zambian Cooking" class="signup-bg-image">
+                    <div class="signup-overlay"></div>
+                </div>
+                <div class="signup-content">
+                    <div class="signup-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Get Your Complete Recipe Collection</h3>
+                    <p>Sign up to receive our full collection of traditional Zambian recipes using our premium Nakonde rice and fresh farm chicken!</p>
+                    <form id="recipe-signup-form" class="signup-form">
+                        <div class="form-row">
+                            <input type="text" id="signup-name" placeholder="Your Name" required>
+                            <input type="email" id="signup-email" placeholder="Your Email Address" required>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-download"></i>
+                                Get Free Recipe Pack
+                            </button>
+                        </div>
+                        <p class="signup-note">
+                            <i class="fas fa-users"></i>
+                            Join over 500+ Zambian families enjoying our recipes!
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipes Section -->
+    <section class="recipes-section">
+        <div class="container">
+            <div class="recipes-grid">
+
+                <!-- Existing Recipes -->
+                <div class="recipe-card" data-recipe="kasgreen-fried-rice">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/RICE (3).jpg" alt="Kasgreen Fried Rice" loading="lazy">
+                        <div class="recipe-badge">Popular</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Kasgreen Fried Rice</h3>
+                        <p>Delicious fried rice made with premium Nakonde rice, fresh vegetables, and aromatic spices.</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 25 mins</span><span><i class="fas fa-users"></i> 4 servings</span><span><i class="fas fa-star"></i> Easy</span></div>
+                        <a href="recipe-kasgreen-fried-rice.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-recipe="golden-chicken-stew">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/CHICKENS (2).jpg" alt="Golden Chicken Stew" loading="lazy">
+                        <div class="recipe-badge">Traditional</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Golden Chicken Stew</h3>
+                        <p>Rich and flavorful chicken stew with our farm-fresh chicken and traditional Zambian spices.</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 45 mins</span><span><i class="fas fa-users"></i> 6 servings</span><span><i class="fas fa-star"></i> Medium</span></div>
+                        <a href="recipe-golden-chicken-stew.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-recipe="zambian-farm-curry">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/CHICKENS (3).jpg" alt="Zambian Farm Curry" loading="lazy">
+                        <div class="recipe-badge">Spicy</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Zambian Farm Curry</h3>
+                        <p>Authentic Zambian curry featuring our fresh farm chicken and premium Nakonde rice.</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 50 mins</span><span><i class="fas fa-users"></i> 6 servings</span><span><i class="fas fa-star"></i> Medium</span></div>
+                        <a href="recipe-zambian-farm-curry.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-recipe="chicken-rice-bowl">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/RICE (5).jpg" alt="Chicken Rice Bowl" loading="lazy">
+                        <div class="recipe-badge">Healthy</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Chicken Rice Bowl</h3>
+                        <p>Nutritious one-bowl meal combining our tender chicken with fluffy Nakonde rice.</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 30 mins</span><span><i class="fas fa-users"></i> 4 servings</span><span><i class="fas fa-star"></i> Easy</span></div>
+                        <a href="recipe-chicken-rice-bowl.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-recipe="traditional-rice-pilaf">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/RICE (4).jpg" alt="Traditional Rice Pilaf" loading="lazy">
+                        <div class="recipe-badge">Classic</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Traditional Rice Pilaf</h3>
+                        <p>Classic Zambian rice pilaf made with our premium Nakonde rice and local herbs.</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 35 mins</span><span><i class="fas fa-users"></i> 8 servings</span><span><i class="fas fa-star"></i> Easy</span></div>
+                        <a href="recipe-traditional-rice-pilaf.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <!-- Added Batch Recipes -->
+                <div class="recipe-card" data-recipe="spicy-zambian-chicken-rice">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/RICE (6).jpg" alt="Spicy Zambian Chicken Rice" loading="lazy">
+                        <div class="recipe-badge">Spicy</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Spicy Zambian Chicken Rice</h3>
+                        <p>A flavorful one-pot rice meal infused with Zambian chili, garlic, and farm-fresh chicken.</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 40 mins</span><span><i class="fas fa-users"></i> 5 servings</span><span><i class="fas fa-star"></i> Medium</span></div>
+                        <a href="recipe-spicy-zambian-chicken-rice.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-recipe="creamy-coconut-chicken-rice">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/RICE (7).jpg" alt="Creamy Coconut Chicken Rice" loading="lazy">
+                        <div class="recipe-badge">Creamy</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Creamy Coconut Chicken Rice</h3>
+                        <p>Inspired by coastal flavors — soft rice simmered in coconut milk with tender chicken pieces.</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 35 mins</span><span><i class="fas fa-users"></i> 4 servings</span><span><i class="fas fa-star"></i> Easy</span></div>
+                        <a href="recipe-creamy-coconut-chicken-rice.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-recipe="kasgreen-smoked-chicken-rice">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/CHICKENS (4).jpg" alt="Kasgreen Smoked Chicken Rice" loading="lazy">
+                        <div class="recipe-badge">Smoky</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Kasgreen Smoked Chicken Rice</h3>
+                        <p>Smoky, rich, and deeply satisfying. Nakonde rice paired with Kasgreen smoked chicken and herbs.</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 45 mins</span><span><i class="fas fa-users"></i> 6 servings</span><span><i class="fas fa-star"></i> Medium</span></div>
+                        <a href="recipe-kasgreen-smoked-chicken-rice.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-recipe="garlic-herb-chicken-fried-rice">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/RICE (8).jpg" alt="Garlic Herb Chicken Fried Rice" loading="lazy">
+                        <div class="recipe-badge">Quick</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Garlic Herb Chicken Fried Rice</h3>
+                        <p>Quick weekday recipe — Nakonde rice stir-fried with chicken, garlic, and green herbs.</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 25 mins</span><span><i class="fas fa-users"></i> 4 servings</span><span><i class="fas fa-star"></i> Easy</span></div>
+                        <a href="recipe-garlic-herb-chicken-fried-rice.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-recipe="sweet-soy-chicken-rice">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/RICE (9).jpg" alt="Sweet Soy Chicken Rice" loading="lazy">
+                        <div class="recipe-badge">Sweet</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Sweet Soy Chicken Rice</h3>
+                        <p>Tender chicken glazed in sweet soy sauce, served with fluffy Nakonde rice — family favorite.</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 30 mins</span><span><i class="fas fa-users"></i> 5 servings</span><span><i class="fas fa-star"></i> Easy</span></div>
+                        <a href="recipe-sweet-soy-chicken-rice.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-recipe="zambian-nshima-chicken">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/RICE (10).jpg" alt="Zambian Nshima with Chicken" loading="lazy">
+                        <div class="recipe-badge">Traditional</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Zambian Nshima with Chicken</h3>
+                        <p>Classic Zambian dish served with thick tomato chicken relish and fresh green vegetables.</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 50 mins</span><span><i class="fas fa-users"></i> 6 servings</span><span><i class="fas fa-star"></i> Medium</span></div>
+                        <a href="recipe-zambian-nshima-chicken.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-recipe="south-african-bobotie">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/CHICKENS (5).jpg" alt="South African Bobotie" loading="lazy">
+                        <div class="recipe-badge">Exotic</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>South African Bobotie</h3>
+                        <p>A baked curried mince dish with an egg topping — sweet, savory, and rich in Cape Malay flavor.</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 60 mins</span><span><i class="fas fa-users"></i> 5 servings</span><span><i class="fas fa-star"></i> Hard</span></div>
+                        <a href="recipe-south-african-bobotie.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-recipe="russian-chicken-stroganoff">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/CHICKEN.jpg" alt="Russian Chicken Stroganoff" loading="lazy">
+                        <div class="recipe-badge">Creamy</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Russian Chicken Stroganoff</h3>
+                        <p>Creamy chicken stew with mushrooms, onions, and sour cream — perfect with boiled rice.</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 40 mins</span><span><i class="fas fa-users"></i> 4 servings</span><span><i class="fas fa-star"></i> Medium</span></div>
+                        <a href="recipe-russian-chicken-stroganoff.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-recipe="japanese-teriyaki-chicken-rice">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/RICE (1).jpg" alt="Japanese Teriyaki Chicken Rice" loading="lazy">
+                        <div class="recipe-badge">Asian</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Japanese Teriyaki Chicken Rice</h3>
+                        <p>Classic Japanese-style grilled chicken coated in sweet soy glaze, served with steamed rice.</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 25 mins</span><span><i class="fas fa-users"></i> 4 servings</span><span><i class="fas fa-star"></i> Easy</span></div>
+                        <a href="recipe-japanese-teriyaki-chicken-rice.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-recipe="mexican-rice-burrito-bowl">
+                    <div class="recipe-image-container">
+                        <img src="assets/img/RICE (2).jpg" alt="Mexican Rice Burrito Bowl" loading="lazy">
+                        <div class="recipe-badge">Fusion</div>
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Mexican Rice Burrito Bowl</h3>
+                        <p>Spicy Mexican rice topped with grilled chicken, beans, avocado, and lime — fiesta in a bowl!</p>
+                        <div class="recipe-meta"><span><i class="fas fa-clock"></i> 30 mins</span><span><i class="fas fa-users"></i> 5 servings</span><span><i class="fas fa-star"></i> Easy</span></div>
+                        <a href="recipe-mexican-rice-burrito-bowl.html" class="recipe-btn">View Full Recipe</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recipe Categories -->
+            <div class="recipe-categories">
+                <h3>Recipe Categories</h3>
+                <div class="category-grid">
+                    <div class="category-card"><i class="fas fa-seedling"></i><h4>Rice Dishes</h4><p>Traditional and modern rice recipes</p></div>
+                    <div class="category-card"><i class="fas fa-drumstick-bite"></i><h4>Chicken Recipes</h4><p>Farm-fresh chicken preparations</p></div>
+                    <div class="category-card"><i class="fas fa-utensils"></i><h4>Complete Meals</h4><p>One-pot and family meals</p></div>
+                    <div class="category-card"><i class="fas fa-heart"></i><h4>Traditional</h4><p>Authentic Zambian flavors</p></div>
+                </div>
+            </div>
+
+            <!-- Cooking Tips -->
+            <div class="cooking-tips">
+                <h3>Cooking Tips from Kasgreen Farms</h3>
+                <div class="tips-grid">
+                    <div class="tip-card"><i class="fas fa-lightbulb"></i><h4>Perfect Rice Every Time</h4><p>Rinse Nakonde rice until water runs clear, use 1:1.5 rice to water ratio for fluffy results.</p></div>
+                    <div class="tip-card"><i class="fas fa-fire"></i><h4>Chicken Preparation</h4><p>Always marinate our farm chicken for 30 minutes to enhance flavor and tenderness.</p></div>
+                    <div class="tip-card"><i class="fas fa-leaf"></i><h4>Healthy Cooking</h4><p>Use fresh garden herbs and minimal oil to bring out natural flavor and nutrition.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Kasgreen Farms Ltd</h4>
+                    <p>Premium rice and chicken products grown with care in Zambia.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="recipes.html">Free Recipes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@kasgreenfarms.com</p>
+                    <p>Phone: +260 97 000 0000</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Kasgreen Farms Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js"></script>
+    
+    <style>
+        /* Navigation - Exact match from index.html */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .nav-logo h2 {
+            color: #28a745;
+            font-weight: 700;
+        }
+
+        .nav-logo a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #28a745;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .bar {
+            width: 25px;
+            height: 3px;
+            background: #333;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+        }
+
+        /* Enhanced Recipe Page Styles */
+        .recipe-image-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            height: 200px;
+        }
+        
+        .recipe-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .recipe-card:hover .recipe-image-container img {
+            transform: scale(1.05);
+        }
+        
+        .recipe-badge {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: linear-gradient(135deg, #27ae60, #2ecc71);
+            color: white;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        
+        .recipe-badge:nth-child(2) {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+        }
+        
+        .recipe-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 1px solid #f0f0f0;
+        }
+        
+        .recipe-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+        }
+        
+        .recipe-info {
+            padding: 20px;
+        }
+        
+        .recipe-info h3 {
+            color: #2c3e50;
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+        
+        .recipe-info p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .recipe-meta {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .recipe-meta span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            background: #f8f9fa;
+            padding: 6px 12px;
+            border-radius: 20px;
+        }
+        
+        .recipe-meta i {
+            color: #00843D;
+        }
+        
+        .recipe-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #00843D, #145A32);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-align: center;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        
+        .recipe-btn:hover {
+            background: linear-gradient(135deg, #145A32, #00843D);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(39, 174, 96, 0.3);
+        }
+        
+        .recipes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        
+        .recipe-signup-banner {
+            position: relative;
+            border-radius: 20px;
+            padding: 50px 40px;
+            margin: 30px 0;
+            text-align: center;
+            color: white;
+            overflow: hidden;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.2);
+        }
+        
+        .signup-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+        
+        .signup-bg-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.4) blur(1px);
+        }
+        
+        .signup-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(0, 132, 61, 0.8), rgba(20, 90, 50, 0.9));
+            z-index: 2;
+        }
+        
+        .signup-content {
+            position: relative;
+            z-index: 3;
+        }
+        
+        .signup-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .signup-icon i {
+            font-size: 2rem;
+            color: white;
+        }
+        
+        .recipe-signup-banner h3 {
+            color: white;
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+        
+        .recipe-signup-banner p {
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 25px;
+        }
+        
+        .signup-form .form-row {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .signup-form input {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1rem;
+            min-width: 200px;
+            flex: 1;
+        }
+        
+        .signup-form button {
+            padding: 15px 35px;
+            border: none;
+            border-radius: 25px;
+            background: linear-gradient(135deg, #00843D, #145A32);
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1rem;
+            box-shadow: 0 5px 20px rgba(39, 174, 96, 0.3);
+        }
+        
+        .signup-form button:hover {
+            background: linear-gradient(135deg, #145A32, #00843D);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(39, 174, 96, 0.4);
+        }
+        
+        .signup-note {
+            margin-top: 20px;
+            font-size: 0.95rem;
+            opacity: 0.9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 12px 20px;
+            border-radius: 25px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .signup-note i {
+            color: #FFD33D;
+        }
+        
+        .category-grid, .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .category-card, .tip-card {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border: 1px solid #f0f0f0;
+        }
+        
+        .category-card:hover, .tip-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+        }
+        
+        .category-card i, .tip-card i {
+            font-size: 2.5rem;
+            color: #27ae60;
+            margin-bottom: 20px;
+        }
+        
+        .category-card h4, .tip-card h4 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .category-card p, .tip-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        @media (max-width: 768px) {
+            .recipes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .signup-form .form-row {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .signup-form input {
+                min-width: 100%;
+            }
+            
+            .recipe-signup-banner {
+                padding: 30px 20px;
+            }
+        }
+
+        /* Updated Header */
+        .recipe-header {
+            background: linear-gradient(135deg, #00843D 0%, #145A32 100%);
+        }
+
+        /* Updated Recipe Cards */
+        .recipe-badge {
+            background: linear-gradient(135deg, #00843D, #145A32);
+        }
+
+        .recipe-btn {
+            background: linear-gradient(135deg, #00843D, #145A32);
+        }
+
+        .recipe-btn:hover {
+            background: linear-gradient(135deg, #145A32, #00843D);
+        }
+
+        .recipe-meta i {
+            color: #00843D;
+        }
+
+        /* Updated Signup Banner */
+        .signup-overlay {
+            background: linear-gradient(135deg, rgba(0, 132, 61, 0.8), rgba(20, 90, 50, 0.9));
+        }
+
+        .signup-form button {
+            background: linear-gradient(135deg, #00843D, #145A32);
+        }
+
+        .signup-form button:hover {
+            background: linear-gradient(135deg, #145A32, #00843D);
+        }
+
+        .signup-note i {
+            color: #FFD33D;
+        }
+
+        /* Navigation */
+        .navbar {
+            background: rgba(20, 90, 50, 0.95);
+        }
+
+        .nav-link {
+            color: #fff;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #FFD33D;
+        }
+
+        .bar {
+            background: #FFD33D;
+        }
+    </style>
+    
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Recipe signup form functionality
+        document.getElementById('recipe-signup-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('signup-name').value;
+            const email = document.getElementById('signup-email').value;
+            
+            if (name && email) {
+                // Create WhatsApp message
+                const message = `Hello! I'd like to receive the complete recipe collection from Kasgreen Farms.
+
+Name: ${name}
+Email: ${email}
+
+Please send me the free recipe pack with traditional Zambian recipes using your premium rice and chicken products.`;
+                
+                const whatsappUrl = `https://wa.me/260977331916?text=${encodeURIComponent(message)}`;
+                window.open(whatsappUrl, '_blank');
+                
+                // Show success message
+                alert('Thank you! You will be redirected to WhatsApp to complete your recipe pack request.');
+                
+                // Reset form
+                this.reset();
+            }
+        });
+        
+        // Add recipe card animations on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe recipe cards for animation
+        document.querySelectorAll('.recipe-card, .category-card, .tip-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
